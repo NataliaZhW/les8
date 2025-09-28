@@ -1,0 +1,20 @@
+# Зависимости
+node_modules/
+
+# Файлы блокировки
+package-lock.json
+
+# Архивы
+*.zip
+
+# Скрытые файлы (кроме .gitignore)
+.*
+!.gitignore
+
+
+
+# node_modules/
+# pnpm-lock.yaml
+# *.zip
+# .*
+# !.gitignore

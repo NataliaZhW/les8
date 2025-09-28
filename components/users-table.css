@@ -1,0 +1,149 @@
+
+/* users.css */
+.users-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.users-table-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.users-table-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #418a41;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.users-table th,
+.users-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.users-table th {
+  background-color: #d2e9d2;
+  font-weight: 600;
+  color: #418a41;
+}
+
+
+.users-table tr.selected {
+  background-color: #e6f7ff;
+}
+
+.users-table tr:hover {
+  background-color: #d6e6d6;
+}
+
+.users-table a {
+  color: #0070f3;
+  text-decoration: none;
+}
+
+.users-table a:hover {
+  text-decoration: underline;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #666;
+}
+
+.select-user-btn {
+  background-color: #418a41;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.select-user-btn:hover {
+  background-color: #1f701f;
+}
+
+.user-details-section,
+.user-posts-section {
+  margin: 30px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.user-details h2,
+.user-posts h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.user-info p {
+  margin: 8px 0;
+}
+
+.show-posts-btn {
+  background-color: #418a41;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.show-posts-btn:hover:not(:disabled) {
+  background-color: #418a41;
+}
+
+.show-posts-btn:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+.post-item {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.post-item h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.post-item p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  color: #666;
+}
+
+.no-user-selected {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-style: italic;
+}
